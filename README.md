@@ -1,4 +1,8 @@
 <p align="center">
+  <img src=".github/repo-card.png" alt="HeritageWeave: Spots Western bias in AI prompts and adds cultural context." width="100%" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/HeritageWeave-Cultural%20AI%20Engine-6366f1?style=for-the-badge&logo=sparkles&logoColor=white" alt="HeritageWeave Badge" />
 </p>
 
