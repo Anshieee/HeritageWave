@@ -257,7 +257,7 @@ HeritageWeave/
 
 | Tool | Version | Required |
 |------|---------|----------|
-| **Node.js** | 18+ | ✅ Yes |
+| **Node.js** | 20.19+ | ✅ Yes |
 | **npm** | 9+ | ✅ Yes |
 | **Python** | 3.9+ | ⚡ Optional (for FastAPI backend) |
 | **MongoDB** | Atlas or Local | ✅ Yes |
